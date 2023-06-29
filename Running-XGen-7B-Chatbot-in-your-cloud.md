@@ -1,6 +1,6 @@
 [XGen-7B](https://huggingface.co/Salesforce/xgen-7b-8k-inst) is a new LLM by Salesforce, released under Apache 2.0.
 
-This repository contains the source code of a [chatbot application](xgen-chatbot/app.py), along with the `dstack` [configuration](xgen-chatbot/.dstack.yml) that allows you to run this application in your cloud with a single command, automatically provisioning cloud resources for you.
+This repository contains the source code of a [chatbot application](https://github.com/dstackai/dstack-examples/blob/main/xgen-chatbot/app.py), along with the `dstack` [configuration](https://github.com/dstackai/dstack-examples/blob/main/xgen-chatbot/.dstack.yml) that allows you to run this application in your cloud with a single command, automatically provisioning cloud resources for you.
 
 ## Prerequisites
 
