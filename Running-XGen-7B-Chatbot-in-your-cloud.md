@@ -7,7 +7,7 @@ This repository contains the source code of a [chatbot application](https://gith
 ## 1. Install and set up `dstack`
 
 ```shell
-pip install "dstack[aws,gcp,azure]" -U
+pip install "dstack[aws,gcp,azure,lambda]" -U
 dstack start
 ```
 
@@ -39,7 +39,7 @@ profiles:
 ## Run the app in your cloud
 
 ```
-dstack run xgen-chatbot --build --reload
+dstack run xgen-chatbot --reload
 ```
 
 `dstack` will automatically forward the port to your local machine, providing secure and convenient access.
